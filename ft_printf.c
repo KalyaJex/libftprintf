@@ -6,12 +6,11 @@
 /*   By: svannay <svannay@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:47:29 by svannay           #+#    #+#             */
-/*   Updated: 2026/11/17 16:19:05 by svannay          ###   ########.fr       */
+/*   Updated: 2026/11/20 11:03:54 by svannay          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libftprintf.h"
-#include <stdio.h>
 
 static int	ft_process_spec(char *str, va_list args, t_char_count *char_count)
 {
