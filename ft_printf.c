@@ -6,7 +6,7 @@
 /*   By: svannay <svannay@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:47:29 by svannay           #+#    #+#             */
-/*   Updated: 2026/11/20 11:03:54 by svannay          ###   ########.fr       */
+/*   Updated: 2026/11/27 15:04:47 by svannay          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,7 +65,7 @@ int	ft_printf(const char *s, ...)
 	int				size;
 	t_char_count	*char_count;
 
-	char_count = malloc(sizeof(char_count));
+	char_count = malloc(sizeof(t_char_count));
 	if (!char_count)
 		return (-1);
 	ft_init_char_count(&char_count);
